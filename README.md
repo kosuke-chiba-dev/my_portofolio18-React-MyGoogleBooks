@@ -147,6 +147,16 @@ Google Books APIを利用して、
 <br>
 <br>
 
+### 2-2. お気に入り本詳細ページ(SP)
+<p align="center">
+  <img src="/screenshots/ShowSP1.svg" width="900" alt="お気に入り本詳細ページ(SP)" />
+</p>
+<hr>
+<br>
+<br>
+<br>
+<br>
+
 ### 3-1. お気に入り本情報編集ページ(PC)
 <p align="center">
   <img src="/screenshots/Edit1.svg" width="900" alt="お気に入り本情報編集ページ(PC)" />
