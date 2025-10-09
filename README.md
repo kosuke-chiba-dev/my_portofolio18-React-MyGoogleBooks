@@ -43,44 +43,44 @@ Google Books APIを利用して、
   <img src="/screenshots/Top1.svg" width="50%" alt="お気に入り本一覧ページ1(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top2.svg" width="900" alt="お気に入り本一覧ページ2(PC)" />
+<p align="left">
+  <img src="/screenshots/Top2.svg" width="50%" alt="お気に入り本一覧ページ2(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top3.svg" width="900" alt="お気に入り本一覧ページ3(PC)" />
+<p align="left">
+  <img src="/screenshots/Top3.svg" width="50%" alt="お気に入り本一覧ページ3(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top4.svg" width="900" alt="お気に入り本一覧ページ4(PC)" />
+<p align="left">
+  <img src="/screenshots/Top4.svg" width="50%" alt="お気に入り本一覧ページ4(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top5.svg" width="900" alt="お気に入り本一覧ページ5(PC)" />
+<p align="left">
+  <img src="/screenshots/Top5.svg" width="50%" alt="お気に入り本一覧ページ5(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top6.svg" width="900" alt="お気に入り本一覧ページ6(PC)" />
+<p align="left">
+  <img src="/screenshots/Top6.svg" width="50%" alt="お気に入り本一覧ページ6(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top7.svg" width="900" alt="お気に入り本一覧ページ7(PC)" />
+<p align="left">
+  <img src="/screenshots/Top7.svg" width="50%" alt="お気に入り本一覧ページ7(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top8.svg" width="900" alt="お気に入り本一覧ページ8(PC)" />
+<p align="left">
+  <img src="/screenshots/Top8.svg" width="50%" alt="お気に入り本一覧ページ8(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top9.svg" width="900" alt="お気に入り本一覧ページ9(PC)" />
+<p align="left">
+  <img src="/screenshots/Top9.svg" width="50%" alt="お気に入り本一覧ページ9(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top10.svg" width="900" alt="お気に入り本一覧ページ10(PC)" />
+<p align="left">
+  <img src="/screenshots/Top10.svg" width="50%" alt="お気に入り本一覧ページ10(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/Top11.svg" width="900" alt="お気に入り本一覧ページ11(PC)" />
+<p align="left">
+  <img src="/screenshots/Top11.svg" width="50%" alt="お気に入り本一覧ページ11(PC)" />
 </p>
 
 <hr>
@@ -88,48 +88,48 @@ Google Books APIを利用して、
 <br>
 
 ### 1-2. お気に入り本一覧ページ(SP)
-<p align="center">
+<p align="left">
   <img src="/screenshots/TopSP1.svg" width="50%" alt="お気に入り本一覧ページ1(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP2.svg" width="900" alt="お気に入り本一覧ページ2(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP2.svg" width="50%" alt="お気に入り本一覧ページ2(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP3.svg" width="900" alt="お気に入り本一覧ページ3(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP3.svg" width="50%" alt="お気に入り本一覧ページ3(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP4.svg" width="900" alt="お気に入り本一覧ページ4(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP4.svg" width="50%" alt="お気に入り本一覧ページ4(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP5.svg" width="900" alt="お気に入り本一覧ページ5(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP5.svg" width="50%" alt="お気に入り本一覧ページ5(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP6.svg" width="900" alt="お気に入り本一覧ページ6(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP6.svg" width="50%" alt="お気に入り本一覧ページ6(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP7.svg" width="900" alt="お気に入り本一覧ページ7(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP7.svg" width="50%" alt="お気に入り本一覧ページ7(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP8.svg" width="900" alt="お気に入り本一覧ページ8(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP8.svg" width="50%" alt="お気に入り本一覧ページ8(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP9.svg" width="900" alt="お気に入り本一覧ページ9(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP9.svg" width="50%" alt="お気に入り本一覧ページ9(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP10.svg" width="900" alt="お気に入り本一覧ページ10(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP10.svg" width="50%" alt="お気に入り本一覧ページ10(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/TopSP11.svg" width="900" alt="お気に入り本一覧ページ11(SP)" />
+<p align="left">
+  <img src="/screenshots/TopSP11.svg" width="50%" alt="お気に入り本一覧ページ11(SP)" />
 </p>
 
 <hr>
@@ -139,8 +139,8 @@ Google Books APIを利用して、
 <br>
 
 ### 2-1. お気に入り本詳細ページ(PC)
-<p align="center">
-  <img src="/screenshots/ShowPC1.svg" width="900" alt="お気に入り本詳細ページ(PC)" />
+<p align="left">
+  <img src="/screenshots/ShowPC1.svg" width="50%" alt="お気に入り本詳細ページ(PC)" />
 </p>
 
 <hr>
@@ -148,8 +148,8 @@ Google Books APIを利用して、
 <br>
 
 ### 2-2. お気に入り本詳細ページ(SP)
-<p align="center">
-  <img src="/screenshots/ShowSP1.svg" width="900" alt="お気に入り本詳細ページ(SP)" />
+<p align="left">
+  <img src="/screenshots/ShowSP1.svg" width="50%" alt="お気に入り本詳細ページ(SP)" />
 </p>
 <hr>
 <br>
@@ -158,8 +158,8 @@ Google Books APIを利用して、
 <br>
 
 ### 3-1. お気に入り本情報編集ページ(PC)
-<p align="center">
-  <img src="/screenshots/EditPC1.svg" width="900" alt="お気に入り本情報編集ページ(PC)" />
+<p align="left">
+  <img src="/screenshots/EditPC1.svg" width="50%" alt="お気に入り本情報編集ページ(PC)" />
 </p>
 
 <hr>
@@ -167,8 +167,8 @@ Google Books APIを利用して、
 <br>
 
 ### 3-2. お気に入り本情報編集ページ(SP)
-<p align="center">
-  <img src="/screenshots/EditSP1.svg" width="900" alt="お気に入り本情報編集ページ(SP)" />
+<p align="left">
+  <img src="/screenshots/EditSP1.svg" width="50%" alt="お気に入り本情報編集ページ(SP)" />
 </p>
 
 <hr>
@@ -178,28 +178,28 @@ Google Books APIを利用して、
 <br>
 
 ### 4-1. 本検索ページ(PC)
-<p align="center">
-  <img src="/screenshots/search1.svg" width="900" alt="本検索ページ1(PC)" />
+<p align="left">
+  <img src="/screenshots/search1.svg" width="50%" alt="本検索ページ1(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/search2.svg" width="900" alt="本検索ページ2(PC)" />
+<p align="left">
+  <img src="/screenshots/search2.svg" width="50%" alt="本検索ページ2(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/search3.svg" width="900" alt="本検索ページ3(PC)" />
+<p align="left">
+  <img src="/screenshots/search3.svg" width="50%" alt="本検索ページ3(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/search4.svg" width="900" alt="本検索ページ4(PC)" />
+<p align="left">
+  <img src="/screenshots/search4.svg" width="50%" alt="本検索ページ4(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/search5.svg" width="900" alt="本検索ページ5(PC)" />
+<p align="left">
+  <img src="/screenshots/search5.svg" width="50%" alt="本検索ページ5(PC)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/search6.svg" width="900" alt="本検索ページ6(PC)" />
+<p align="left">
+  <img src="/screenshots/search6.svg" width="50%" alt="本検索ページ6(PC)" />
 </p>
 
 <hr>
@@ -207,28 +207,28 @@ Google Books APIを利用して、
 <br>
 
 ### 4-2. 本検索ページ(SP)
-<p align="center">
-  <img src="/screenshots/searchSP1.svg" width="900" alt="本検索ページ1(SP)" />
+<p align="left">
+  <img src="/screenshots/searchSP1.svg" width="50%" alt="本検索ページ1(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/searchSP2.svg" width="900" alt="本検索ページ2(SP)" />
+<p align="left">
+  <img src="/screenshots/searchSP2.svg" width="50%" alt="本検索ページ2(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/searchSP3.svg" width="900" alt="本検索ページ3(SP)" />
+<p align="left">
+  <img src="/screenshots/searchSP3.svg" width="50%" alt="本検索ページ3(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/searchSP4.svg" width="900" alt="本検索ページ4(SP)" />
+<p align="left">
+  <img src="/screenshots/searchSP4.svg" width="50%" alt="本検索ページ4(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/searchSP5.svg" width="900" alt="本検索ページ5(SP)" />
+<p align="left">
+  <img src="/screenshots/searchSP5.svg" width="50%" alt="本検索ページ5(SP)" />
 </p>
 
-<p align="center">
-  <img src="/screenshots/searchSP6.svg" width="900" alt="本検索ページ6(SP)" />
+<p align="left">
+  <img src="/screenshots/searchSP6.svg" width="50%" alt="本検索ページ6(SP)" />
 </p>
 
 <hr>
@@ -238,8 +238,8 @@ Google Books APIを利用して、
 <br>
 
 ### 5-1. NotFoundページ(PC)
-<p align="center">
-  <img src="/screenshots/NotFound.svg" width="900" alt="NotFoundページ(PC)" />
+<p align="left">
+  <img src="/screenshots/NotFound.svg" width="50%" alt="NotFoundページ(PC)" />
 </p>
 
 <hr>
@@ -248,8 +248,8 @@ Google Books APIを利用して、
 
 
 ### 5-2. NotFoundページ(SP)
-<p align="center">
-  <img src="/screenshots/NotFoundSp.svg" width="900" alt="NotFoundページ(SP)" />
+<p align="left">
+  <img src="/screenshots/NotFoundSp.svg" width="50%" alt="NotFoundページ(SP)" />
 </p>
 
 <hr>
@@ -259,8 +259,8 @@ Google Books APIを利用して、
 <br>
 
 ### 6-1. 指定した本が存在しなかった場合に表示するページ(PC)
-<p align="center">
-  <img src="/screenshots/SearchURLEdit1.svg" width="900" alt="指定した本が存在しなかった場合に表示するページ(PC)" />
+<p align="left">
+  <img src="/screenshots/SearchURLEdit1.svg" width="50%" alt="指定した本が存在しなかった場合に表示するページ(PC)" />
 </p>
 
 <hr>
@@ -268,8 +268,8 @@ Google Books APIを利用して、
 <br>
 
 ### 6-2. 指定した本が存在しなかった場合に表示するページ(SP)
-<p align="center">
-  <img src="/screenshots/SearchURLEditSP1.svg" width="900" alt="指定した本が存在しなかった場合に表示するページ(SP)" />
+<p align="left">
+  <img src="/screenshots/SearchURLEditSP1.svg" width="50%" alt="指定した本が存在しなかった場合に表示するページ(SP)" />
 </p>
 
 
