@@ -150,6 +150,10 @@ Google Books APIを利用して、
   <img src="/screenshots/Edit1.svg" width="900" alt="お気に入り本情報編集ページ(PC)" />
 </p>
 
+<hr>
+<br>
+<br>
+
 ### 3-2. お気に入り本情報編集ページ(SP)
 <p align="center">
   <img src="/screenshots/EditSP1.svg" width="900" alt="お気に入り本情報編集ページ(SP)" />
@@ -222,6 +226,10 @@ Google Books APIを利用して、
   <img src="/screenshots/NotFound.svg" width="900" alt="NotFoundページ(PC)" />
 </p>
 
+<hr>
+<br>
+<br>
+
 
 ### 5-2. NotFoundページ(SP)
 <p align="center">
@@ -236,6 +244,10 @@ Google Books APIを利用して、
 <p align="center">
   <img src="/screenshots/SearchURLEdit1.svg" width="900" alt="指定した本が存在しなかった場合に表示するページ(PC)" />
 </p>
+
+<hr>
+<br>
+<br>
 
 ### 6-2. 指定した本が存在しなかった場合に表示するページ(SP)
 <p align="center">
