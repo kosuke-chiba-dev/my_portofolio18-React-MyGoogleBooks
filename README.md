@@ -135,6 +135,8 @@ Google Books APIを利用して、
 <hr>
 <br>
 <br>
+<br>
+<br>
 
 ### 2-1. お気に入り本詳細ページ(PC)
 <p align="center">
@@ -160,6 +162,8 @@ Google Books APIを利用して、
 </p>
 
 <hr>
+<br>
+<br>
 <br>
 <br>
 
@@ -220,6 +224,8 @@ Google Books APIを利用して、
 <hr>
 <br>
 <br>
+<br>
+<br>
 
 ### 5-1. NotFoundページ(PC)
 <p align="center">
@@ -237,6 +243,8 @@ Google Books APIを利用して、
 </p>
 
 <hr>
+<br>
+<br>
 <br>
 <br>
 
