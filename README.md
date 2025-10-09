@@ -83,7 +83,7 @@ Google Books APIを利用して、
   <img src="/screenshots/Top11.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
   
@@ -131,7 +131,7 @@ Google Books APIを利用して、
   <img src="/screenshots/TopSP11.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
 
@@ -139,7 +139,7 @@ Google Books APIを利用して、
   <img src="/screenshots/Show1.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
 
@@ -151,7 +151,7 @@ Google Books APIを利用して、
   <img src="/screenshots/EditSP1.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
 
@@ -179,7 +179,7 @@ Google Books APIを利用して、
   <img src="/screenshots/search6.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
 
@@ -207,7 +207,7 @@ Google Books APIを利用して、
   <img src="/screenshots/searchSP6.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
 
@@ -219,7 +219,7 @@ Google Books APIを利用して、
   <img src="/screenshots/NotFoundSp.svg" width="900" alt="トップページ1" />
 </p>
 
-<sh>
+<hr>
 <br>
 <br>
 
