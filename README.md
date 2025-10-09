@@ -140,7 +140,7 @@ Google Books APIを利用して、
 
 ### 2-1. お気に入り本詳細ページ(PC)
 <p align="center">
-  <img src="/screenshots/Show1.svg" width="900" alt="お気に入り本詳細ページ(PC)" />
+  <img src="/screenshots/ShowPC1.svg" width="900" alt="お気に入り本詳細ページ(PC)" />
 </p>
 
 <hr>
@@ -159,7 +159,7 @@ Google Books APIを利用して、
 
 ### 3-1. お気に入り本情報編集ページ(PC)
 <p align="center">
-  <img src="/screenshots/Edit1.svg" width="900" alt="お気に入り本情報編集ページ(PC)" />
+  <img src="/screenshots/EditPC1.svg" width="900" alt="お気に入り本情報編集ページ(PC)" />
 </p>
 
 <hr>
