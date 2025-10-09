@@ -37,50 +37,50 @@ Google Books APIを利用して、
 
 ## スクリーンショット
 
-### 1. トップページ
+### 1. お気に入り本一覧ページ
 
 <p align="center">
-  <img src="/screenshots/Top1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top1.svg" width="900" alt="お気に入り本一覧ページ1" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top2.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top2.svg" width="900" alt="お気に入り本一覧ページ2" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top3.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top3.svg" width="900" alt="お気に入り本一覧ページ3" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top4.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top4.svg" width="900" alt="お気に入り本一覧ページ4" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top5.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top5.svg" width="900" alt="お気に入り本一覧ページ5" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top6.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top6.svg" width="900" alt="お気に入り本一覧ページ6" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top7.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top7.svg" width="900" alt="お気に入り本一覧ページ7" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top8.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top8.svg" width="900" alt="お気に入り本一覧ページ8" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top9.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top9.svg" width="900" alt="お気に入り本一覧ページ9" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top10.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top10.svg" width="900" alt="お気に入り本一覧ページ10" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/Top11.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Top11.svg" width="900" alt="お気に入り本一覧ページ11" />
 </p>
 
 <hr>
@@ -88,55 +88,47 @@ Google Books APIを利用して、
 <br>
   
 <p align="center">
-  <img src="/screenshots/TopSP1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP1.svg" width="900" alt="お気に入り本一覧ページSP画面1" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP2.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP2.svg" width="900" alt="お気に入り本一覧ページSP画面2" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP3.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP3.svg" width="900" alt="お気に入り本一覧ページSP画面3" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP4.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP4.svg" width="900" alt="お気に入り本一覧ページSP画面4" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP5.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP5.svg" width="900" alt="お気に入り本一覧ページSP画面5" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP6.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP6.svg" width="900" alt="お気に入り本一覧ページSP画面6" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP7.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP7.svg" width="900" alt="お気に入り本一覧ページSP画面7" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP8.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP8.svg" width="900" alt="お気に入り本一覧ページSP画面8" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP9.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP9.svg" width="900" alt="お気に入り本一覧ページSP画面9" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP10.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP10.svg" width="900" alt="お気に入り本一覧ページSP画面10" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/TopSP11.svg" width="900" alt="トップページ1" />
-</p>
-
-<hr>
-<br>
-<br>
-
-<p align="center">
-  <img src="/screenshots/Show1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/TopSP11.svg" width="900" alt="お気に入り本一覧ページSP画面11" />
 </p>
 
 <hr>
@@ -144,11 +136,7 @@ Google Books APIを利用して、
 <br>
 
 <p align="center">
-  <img src="/screenshots/Edit1.svg" width="900" alt="トップページ1" />
-</p>
-
-<p align="center">
-  <img src="/screenshots/EditSP1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Show1.svg" width="900" alt="お気に入り本詳細ページ" />
 </p>
 
 <hr>
@@ -156,27 +144,11 @@ Google Books APIを利用して、
 <br>
 
 <p align="center">
-  <img src="/screenshots/search1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/Edit1.svg" width="900" alt="お気に入り本情報編集ページ" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/search2.svg" width="900" alt="トップページ1" />
-</p>
-
-<p align="center">
-  <img src="/screenshots/search3.svg" width="900" alt="トップページ1" />
-</p>
-
-<p align="center">
-  <img src="/screenshots/search4.svg" width="900" alt="トップページ1" />
-</p>
-
-<p align="center">
-  <img src="/screenshots/search5.svg" width="900" alt="トップページ1" />
-</p>
-
-<p align="center">
-  <img src="/screenshots/search6.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/EditSP1.svg" width="900" alt="お気に入り本情報編集ページ-SP画面" />
 </p>
 
 <hr>
@@ -184,39 +156,27 @@ Google Books APIを利用して、
 <br>
 
 <p align="center">
-  <img src="/screenshots/searchSP1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/search1.svg" width="900" alt="本検索ページ1" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/searchSP2.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/search2.svg" width="900" alt="本検索ページ2" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/searchSP3.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/search3.svg" width="900" alt="本検索ページ3" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/searchSP4.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/search4.svg" width="900" alt="本検索ページ4" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/searchSP5.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/search5.svg" width="900" alt="本検索ページ5" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/searchSP6.svg" width="900" alt="トップページ1" />
-</p>
-
-<hr>
-<br>
-<br>
-
-<p align="center">
-  <img src="/screenshots/NotFound.svg" width="900" alt="トップページ1" />
-</p>
-
-<p align="center">
-  <img src="/screenshots/NotFoundSp.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/search6.svg" width="900" alt="本検索ページ6" />
 </p>
 
 <hr>
@@ -224,11 +184,51 @@ Google Books APIを利用して、
 <br>
 
 <p align="center">
-  <img src="/screenshots/SearchURLEdit1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/searchSP1.svg" width="900" alt="本検索ページ1-SP画面" />
 </p>
 
 <p align="center">
-  <img src="/screenshots/SearchURLEditSP1.svg" width="900" alt="トップページ1" />
+  <img src="/screenshots/searchSP2.svg" width="900" alt="本検索ページ2-SP画面" />
+</p>
+
+<p align="center">
+  <img src="/screenshots/searchSP3.svg" width="900" alt="本検索ページ3-SP画面" />
+</p>
+
+<p align="center">
+  <img src="/screenshots/searchSP4.svg" width="900" alt="本検索ページ4-SP画面" />
+</p>
+
+<p align="center">
+  <img src="/screenshots/searchSP5.svg" width="900" alt="本検索ページ5-SP画面" />
+</p>
+
+<p align="center">
+  <img src="/screenshots/searchSP6.svg" width="900" alt="本検索ページ6-SP画面" />
+</p>
+
+<hr>
+<br>
+<br>
+
+<p align="center">
+  <img src="/screenshots/NotFound.svg" width="900" alt="NotFoundページ" />
+</p>
+
+<p align="center">
+  <img src="/screenshots/NotFoundSp.svg" width="900" alt="NotFoundページ-SP画面" />
+</p>
+
+<hr>
+<br>
+<br>
+
+<p align="center">
+  <img src="/screenshots/SearchURLEdit1.svg" width="900" alt="指定した本が存在しなかった場合に表示するページ" />
+</p>
+
+<p align="center">
+  <img src="/screenshots/SearchURLEditSP1.svg" width="900" alt="指定した本が存在しなかった場合に表示するページ-SP" />
 </p>
 
 
