@@ -1,4 +1,4 @@
-# My Google Books - お気に入り本リストアプリ（Google Books API）
+# My Google Books - お気に入り本リスト管理アプリ（Google Books API）
 
 ## 現状のニーズ
 - 読んだ本やこれから読みたい本を検索して、リスト化したい。
